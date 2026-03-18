@@ -1,0 +1,5 @@
+Olá 
+meu nome é (as divas e o Kauã)
+curso : desenvolvimento de sistemas
+Escola : Attilia prado margarido
+Este é meu primeiro repositorio no GitHub.
